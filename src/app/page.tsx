@@ -191,7 +191,7 @@ export default function Page() {
       <Grain />
 
       {/* Header */}
-      <header className="relative bg-primary text-primary-foreground">
+      <header className="relative bg-[#09172b] text-white">
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0"
@@ -203,7 +203,7 @@ export default function Page() {
         <div className="relative mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-5">
           <div className="flex items-center gap-2">
             <span className="text-lg font-extrabold tracking-tight">PASTILA</span>
-            <span className="text-sm font-medium text-primary-foreground/60">
+            <span className="text-sm font-medium text-white/60">
               · контент-система
             </span>
           </div>
@@ -416,7 +416,7 @@ export default function Page() {
         </section>
 
         {/* Outcomes */}
-        <section className="relative overflow-hidden bg-primary py-16 text-primary-foreground md:py-20">
+        <section className="relative overflow-hidden bg-[#09172b] py-16 text-white md:py-20">
           <DotGrid className="opacity-60" />
           <Glow
             className="right-[-10%] top-[-40%] size-[520px]"
@@ -435,7 +435,7 @@ export default function Page() {
                   <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-accent/20">
                     <Check className="size-4 text-accent" />
                   </span>
-                  <p className="text-base leading-relaxed text-primary-foreground/90">
+                  <p className="text-base leading-relaxed text-white/90">
                     {o}
                   </p>
                 </div>
@@ -485,7 +485,7 @@ export default function Page() {
       </main>
 
       {/* Footer */}
-      <footer className="relative border-t border-white/10 bg-primary text-primary-foreground">
+      <footer className="relative border-t border-white/10 bg-[#09172b] text-white">
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0"
@@ -497,7 +497,7 @@ export default function Page() {
         <div className="relative mx-auto flex w-full max-w-6xl flex-col gap-4 px-5 py-8 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-col gap-1">
             <span className="text-sm font-semibold">Николай Акулинин</span>
-            <span className="text-sm text-primary-foreground/60">
+            <span className="text-sm text-white/60">
               маркетинг-инженер · автоматизация контента и SEO
             </span>
           </div>

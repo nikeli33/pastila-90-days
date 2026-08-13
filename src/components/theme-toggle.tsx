@@ -17,7 +17,7 @@ export function ThemeToggle() {
       variant="ghost"
       size="icon"
       aria-label="Переключить тему"
-      className="rounded-full text-primary-foreground hover:bg-white/10 hover:text-primary-foreground"
+      className="rounded-full text-white hover:bg-white/10 hover:text-white"
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
     >
       {mounted && resolvedTheme === "dark" ? <Moon /> : <Sun />}

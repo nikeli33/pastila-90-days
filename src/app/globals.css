@@ -1,26 +1,131 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-montserrat);
+  --font-mono: var(--font-montserrat);
+  --font-heading: var(--font-montserrat);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  /* Стилистика lifestylecentre.ru */
+  --background: #f3f7ff;
+  --foreground: #333333;
+  --card: #ffffff;
+  --card-foreground: #333333;
+  --popover: #ffffff;
+  --popover-foreground: #333333;
+  --primary: #09172b; /* тёмно-синий (шапка/акценты) */
+  --primary-foreground: #ffffff;
+  --secondary: #e9effb;
+  --secondary-foreground: #09172b;
+  --muted: #e9effb;
+  --muted-foreground: #5b6472;
+  --accent: #7b9cff; /* фирменный синий */
+  --accent-foreground: #09172b;
+  --destructive: #e0445a;
+  --border: #dce4f2;
+  --input: #dce4f2;
+  --ring: #7b9cff;
+  --chart-1: #7b9cff;
+  --chart-2: #09172b;
+  --chart-3: #5b6472;
+  --chart-4: #a8b8d8;
+  --chart-5: #ff2173;
+  --radius: 0.75rem;
+  --sidebar: #f3f7ff;
+  --sidebar-foreground: #333333;
+  --sidebar-primary: #09172b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e9effb;
+  --sidebar-accent-foreground: #09172b;
+  --sidebar-border: #dce4f2;
+  --sidebar-ring: #7b9cff;
+}
+
+.dark {
+  --background: #09172b;
+  --foreground: #e9effb;
+  --card: #0f2038;
+  --card-foreground: #e9effb;
+  --popover: #0f2038;
+  --popover-foreground: #e9effb;
+  --primary: #7b9cff;
+  --primary-foreground: #09172b;
+  --secondary: #16283f;
+  --secondary-foreground: #e9effb;
+  --muted: #16283f;
+  --muted-foreground: #a8b8d8;
+  --accent: #7b9cff;
+  --accent-foreground: #09172b;
+  --destructive: #ff6b85;
+  --border: rgba(233, 239, 251, 0.12);
+  --input: rgba(233, 239, 251, 0.16);
+  --ring: #7b9cff;
+  --chart-1: #7b9cff;
+  --chart-2: #e9effb;
+  --chart-3: #a8b8d8;
+  --chart-4: #5b6472;
+  --chart-5: #ff2173;
+  --sidebar: #0f2038;
+  --sidebar-foreground: #e9effb;
+  --sidebar-primary: #7b9cff;
+  --sidebar-primary-foreground: #09172b;
+  --sidebar-accent: #16283f;
+  --sidebar-accent-foreground: #e9effb;
+  --sidebar-border: rgba(233, 239, 251, 0.12);
+  --sidebar-ring: #7b9cff;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
 }
